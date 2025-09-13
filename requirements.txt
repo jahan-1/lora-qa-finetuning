@@ -1,0 +1,18 @@
+# Core ML/DL libraries
+torch 
+transformers
+datasets 
+evaluate 
+
+# Parameter-Efficient Fine-Tuning library
+peft 
+
+# For SQuAD metric calculation
+torchmetrics
+
+# For monitoring and logging
+tensorboard
+
+# For ploting
+matplotlib
+seaborn
